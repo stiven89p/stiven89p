@@ -1,32 +1,18 @@
-<h1 align="left">Hey 👋 What's up?</h1>
+# Hola, soy Stiven Posada 👋
 
-###
+Estudiante de Ingeniería de Sistemas en Bogotá, Colombia. Me gusta construir aplicaciones que capturan, organizan y mueven datos.
 
-<p align="left">My name is Stiven Posada <br>I am from Colombia 🇨🇴</p>
+## Lo que hago
+- Aplicaciones web y APIs con Python y FastAPI
+- Automatizaciones con Google Apps Script
+- Consultas y modelos de datos en SQL, con PostgreSQL y BigQuery
 
-###
+## Herramientas
+Python · FastAPI · SQLModel · PostgreSQL · SQL · BigQuery · Google Apps Script · Looker · React · Git
 
-<h2 align="left">About me</h2>
+## Proyectos destacados
+- [Gol a Gol](https://github.com/stiven89p/GolAGol): plataforma de estadísticas del fútbol colombiano.
+- [Tranportarte](https://github.com/stiven89p/Tranportarte): API para gestionar buses.
 
-###
-
-<p align="left">✨ Creating bugs since 2006<br>📚 I'm currently learning FastAPI</p>
-
-###
-
-<h2 align="left">I code with</h2>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pycharm/pycharm-original.svg" height="40" alt="pycharm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-</div>
-
-###
-
+## Contacto
+[LinkedIn](https://www.linkedin.com/in/stiven-posada-b5023b174/)
